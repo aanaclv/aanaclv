@@ -1,12 +1,4 @@
-<p align="center">
-</p>
-
-#
-
-<p align="center">
-  <img align="right" alt="" height="190px" src="./src/study.gif">
-  
-<h2> Hello, nice to see you here! ˚˖𓍢ִ໋🦢˚</h2>
+<h2 align="center"> Hello, nice to see you here! ˚˖𓍢ִ໋🦢˚</h2>
 
 <p align="justify">
 I am <strong>Ana Clara</strong>, a <strong>Systems Analysis and Development</strong> student at <strong>CESAR School</strong> and a passionate software developer focused on building efficient, functional, and well-structured solutions.
@@ -42,7 +34,6 @@ I enjoy creating scalable solutions while applying principles such as <strong>SO
   <img src="https://img.shields.io/badge/Github-880E4F?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-#
 ## 💼 Professional Experience
 
 <img align="left" height="64px" width="64px" alt="ETE" src="./deloitte.png"/>
@@ -51,8 +42,6 @@ I enjoy creating scalable solutions while applying principles such as <strong>SO
 [**Deloitte**](https://www.deloittebrasil.org/) • Trainee \
 `Tax Compliance` • `Indirect Tax` • `Tax Technology` • `Data Analytics`
 <br/> 
-
-<br clear="left"/>
 
 ## **Academic Experience**
 
