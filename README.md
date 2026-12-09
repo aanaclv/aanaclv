@@ -43,9 +43,9 @@ I enjoy creating scalable solutions while applying principles such as <strong>SO
 </p>
 
 #
-## 💼 Experiência Profissional
+## 💼 Professional Experience
 
-<img align="left" height="64px" width="64px" alt="Deloitte" src="https://cdn.worldvectorlogo.com/logos/deloitte-1.svg"/>
+<img align="left" height="64px" width="64px" alt="ETE" src="./deloitte.png"/>
 
 **Tax Analyst** \
 [**Deloitte**](https://www.deloittebrasil.org/) • Trainee \
@@ -54,27 +54,27 @@ I enjoy creating scalable solutions while applying principles such as <strong>SO
 
 <br clear="left"/>
 
-## **Experiência Acadêmica**
+## **Academic Experience**
 
 [<img align="left" height="64px" width="64px" alt="Warpnet" src="https://tse2.mm.bing.net/th/id/OIP.dpWOXcBxMjKUIZAIeVsydQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.cesar.school/)
 
-**Análise e Desenvolvimendo de Sistemas (Em adndamento)** \
-[**CESAR School**](https://www.cesar.school/) • Tecnólogo \
-`Desenvolvimento de Software` • `Programação` • `Banco de Dados` \
+**Systems Analysis and Development (In progress)** \
+[**CESAR School**](https://www.cesar.school/) • Associate Degree \
+`Software Development` • `Programming ` • `Databases` 
 <br/> 
 
 [<img align="left" height="64px" width="64px" alt="Warpnet" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
 
-**Residência Tecnólogica do Porto Digital** \
-[**Porto Digital**](https://www.portodigital.org/) • Embarque Digital \
-`Tecnologia` • `Transformação Digital` • `Metodologias Ágeis` • `Inovação`
+**Porto Digital Technological Residency** \
+[**Porto Digital**](https://www.portodigital.org/) • Digital Onboarding \
+`Technology` • `Digital Transformation` • `Agile Methodologies` • `Innovation`
 <br/> 
 
-[<img align="left" height="64px" width="64px" alt="Warpnet" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
+<img align="left" height="64px" width="64px" alt="ETE" src="./ete-logo.png"/>
 
-**Técnico em Administração** \
-[**ETE**](https://www.educacaoprofissional.org/selecao/) • Ensino Médio-Técnico \
-`Administração` • `Gestão de Processos` • `Empreendedorismo` • `Planejamento Estratégico`
+**Administrative Technician** \
+[**ETE**](https://www.educacaoprofissional.org/selecao/) • Technical High School Education \
+`Administration` • `Process Management` • `Entrepreneurship` • `Strategic Planning`
 <br/> 
 
 
