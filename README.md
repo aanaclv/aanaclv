@@ -42,6 +42,36 @@
 </p>
 
 #
+## 💼 Experiência Profissional
+
+<img align="left" height="64px" width="64px" alt="Deloitte" src="https://cdn.worldvectorlogo.com/logos/deloitte-1.svg"/>
+
+### Tax Analyst
+**Deloitte** • Analyst
+
+`Tax Compliance` • `Indirect Tax` • `Tax Technology` • `Data Analytics`
+
+Atuação em rotinas tributárias, análise de dados fiscais, suporte a projetos de tecnologia tributária e automação de processos.
+
+<br clear="left"/>
+
+[<img align="left" height="64px" width="64px" alt="Warpnet" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
+
+**Residência Tecnólogica do Porto Digital** \
+[**Porto Digital**](https://www.portodigital.org/) • Embarque Digital \
+`Empregabilidade`, `Tecnologia`, `Inovação`. \
+<br/> 
+
+
+## **Experiência Profissional**
+
+<img align="left" height="64px" width="64px" alt="Deloitte" src="[https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Deloitte.svg/512px-Deloitte.svg.png](https://www.logo.dev/search/brands/deloitte.com)"/>
+
+**Tax Analyst** \
+[**Deloitte**](https://www.deloitte.com/br-pt) • Analista \
+`INCLUIR`, `INCLUIR`, `INCLUIR`. \
+<br/> 
+
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aanaclv/aanaclv/output/github-contribution-grid-snake-dark.svg">
