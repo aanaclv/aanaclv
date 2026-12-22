@@ -29,7 +29,7 @@ I enjoy creating scalable solutions while applying principles such as <strong>SO
   <img src="https://img.shields.io/badge/clean%20architecture-AD1457?style=for-the-badge&logo=c-sharp&logoColor=white" />
   <img src="https://img.shields.io/badge/ASP%20.net%20core-BA68C8?style=for-the-badge&logo=c-sharp&logoColor=white" />
   <img src="https://img.shields.io/badge/EF%20Core-E91E63?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/LINQ-F48FB1?style=for-the-badge&logo=c-sharp&logoColor=white;color=black" />
+  <img src="https://img.shields.io/badge/Javascript-F48FB1?style=for-the-badge&logo=javascript&logoColor=white;color=black" />
   <img src="https://img.shields.io/badge/Git-C2185B?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Github-880E4F?style=for-the-badge&logo=github&logoColor=white" />
 </p>
