@@ -3,7 +3,7 @@
 <p align="justify">
 I am <strong>Ana Clara</strong>, a <strong>Systems Analysis and Development</strong> student at <strong>CESAR School</strong> and a passionate software developer focused on building efficient, functional, and well-structured solutions.
 
-My main interests are <strong>Java</strong>, <strong>C#</strong>, and the <strong>.NET ecosystem</strong>, where I enjoy developing applications, solving problems, and turning ideas into clean, maintainable code. I am constantly improving my skills in software architecture, object-oriented programming, databases, APIs, and development best practices.
+I enjoy developing applications, solving problems, and turning ideas into clean, maintainable code. I am constantly improving my skills in software architecture, object-oriented programming, databases, APIs, and development best practices.
 
 I enjoy creating scalable solutions while applying principles such as <strong>SOLID</strong>, <strong>Clean Architecture</strong>, and clean code.
 </p>
